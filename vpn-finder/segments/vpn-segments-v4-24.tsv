@@ -409,7 +409,6 @@
 89.117.47.0/24	surfshark
 89.117.104.0/24	surfshark
 89.149.52.0/24	pia
-89.187.160.0/24	surfshark
 89.187.161.0/24	AMBIGUO
 89.187.163.0/24	surfshark
 89.187.168.0/24	surfshark
@@ -775,13 +774,12 @@
 149.34.248.0/24	nordvpn
 149.34.249.0/24	nordvpn
 149.34.250.0/24	surfshark
-149.34.253.0/24	surfshark
 149.36.48.0/24	surfshark
 149.40.48.0/24	nordvpn
 149.40.50.0/24	AMBIGUO
 149.40.51.0/24	nordvpn
 149.40.52.0/24	nordvpn
-149.40.53.0/24	AMBIGUO
+149.40.53.0/24	nordvpn
 149.40.54.0/24	surfshark
 149.40.55.0/24	nordvpn
 149.40.56.0/24	AMBIGUO
@@ -789,7 +787,7 @@
 149.40.58.0/24	surfshark
 149.40.59.0/24	nordvpn
 149.40.62.0/24	nordvpn
-149.40.63.0/24	nordvpn
+149.40.63.0/24	AMBIGUO
 149.50.209.0/24	surfshark
 149.50.213.0/24	nordvpn
 149.50.214.0/24	nordvpn
@@ -1182,6 +1180,7 @@
 185.253.97.0/24	surfshark
 185.253.99.0/24	mullvad
 185.253.163.0/24	nordvpn
+185.254.75.0/24	mullvad
 186.247.35.0/24	nordvpn
 186.247.37.0/24	nordvpn
 186.247.38.0/24	nordvpn
@@ -1567,6 +1566,7 @@
 194.35.232.0/24	nordvpn
 194.35.233.0/24	nordvpn
 194.35.235.0/24	nordvpn
+194.36.25.0/24	mullvad
 194.36.108.0/24	surfshark
 194.54.144.0/24	surfshark
 194.62.107.0/24	pia
