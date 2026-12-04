@@ -76,6 +76,7 @@
 2406:d501:f:dff::/64	mullvad
 2406:d501:f:e00::/64	mullvad
 2602:f99d::/64	mullvad
+2602:f9cb::/64	mullvad
 2602:fa19::/64	mullvad
 2602:fa45::/64	mullvad
 2602:fa47::/64	mullvad
@@ -393,6 +394,7 @@
 2a06:3040:18:210::/64	mullvad
 2a06:3040:22:620::/64	mullvad
 2a06:3040:31:601::/64	mullvad
+2a07:bdc6::/64	mullvad
 2a07:d883:600:1::/64	mullvad
 2a07:d883:600:2::/64	mullvad
 2a07:d883:600:3::/64	mullvad
