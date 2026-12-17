@@ -418,6 +418,7 @@
 2a07:d883:705:3::/64	mullvad
 2a07:d883:706::/64	mullvad
 2a09:9b81::/64	mullvad
+2a09:9b82::/64	mullvad
 2a09:9b83::/64	mullvad
 2a09:9b84::/64	mullvad
 2a09:9b85::/64	mullvad
@@ -461,5 +462,6 @@
 2a11:3:500::/64	mullvad
 2a12:601::/64	mullvad
 2a12:602::/64	mullvad
+2a12:603::/64	mullvad
 2a12:605::/64	mullvad
 2a12:606::/64	mullvad
