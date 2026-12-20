@@ -1,16 +1,16 @@
 {
  "schema_version": "2.0",
  "generator": "vpn-finder",
- "generated_at": "2026-12-19T00:00:00-03:00",
- "run_date": "2026-12-19",
+ "generated_at": "2026-12-20T00:00:00-03:00",
+ "run_date": "2026-12-20",
  "window_days": 30,
  "sources": {
   "nordvpn": {
    "url": "https://api.nordvpn.com/v1/servers?limit=0",
    "status": "ok",
    "error": null,
-   "addresses": 6824,
-   "hostnames": 6824
+   "addresses": 6823,
+   "hostnames": 6823
   },
   "mullvad": {
    "url": "https://api.mullvad.net/www/relays/all/",
@@ -23,56 +23,56 @@
    "url": "https://serverlist.piaservers.net/vpninfo/servers/v6",
    "status": "ok",
    "error": null,
-   "addresses": 1597,
-   "hostnames": 380
+   "addresses": 1584,
+   "hostnames": 377
   },
   "surfshark": {
    "url": "https://api.surfshark.com/v3/server/clusters",
    "status": "ok",
    "error": null,
-   "addresses": 282,
-   "hostnames": 142
+   "addresses": 280,
+   "hostnames": 141
   },
   "ipvanish": {
    "url": "https://configs.ipvanish.com/configs/configs.zip",
    "status": "ok",
    "error": null,
-   "addresses": 3604,
-   "hostnames": 3604
+   "addresses": 3608,
+   "hostnames": 3608
   }
  },
  "dns": {
   "attempted": 3761,
-  "answered": 3746,
+  "answered": 3749,
   "empty": 0,
-  "failed": 15,
-  "with_ipv4": 3746,
+  "failed": 12,
+  "with_ipv4": 3749,
   "with_ipv6": 0,
-  "success_pct": 99.6
+  "success_pct": 99.7
  },
  "totals": {
-  "ips": 20375,
-  "ipv4": 19770,
+  "ips": 20298,
+  "ipv4": 19693,
   "ipv6": 605,
-  "pairs": 20637,
-  "hostnames": 12371,
-  "active": 13449,
-  "retained": 6926
+  "pairs": 20542,
+  "hostnames": 12352,
+  "active": 13437,
+  "retained": 6861
  },
  "changes": {
-  "added": 80,
-  "removed": 188
+  "added": 59,
+  "removed": 136
  },
  "cidr": {
-  "ipv4_blocks": 18995,
+  "ipv4_blocks": 18927,
   "ipv6_blocks": 605
  },
  "segments": {
   "ipv4_24": {
-   "total": 1800,
-   "exclusive": 1694,
-   "ambiguous": 106,
-   "exclusive_pct": 94.1
+   "total": 1797,
+   "exclusive": 1692,
+   "ambiguous": 105,
+   "exclusive_pct": 94.2
   },
   "ipv6_64": {
    "total": 466,
@@ -91,11 +91,11 @@
    "ipv6": 605
   },
   "pia": {
-   "ipv4": 5628,
+   "ipv4": 5557,
    "ipv6": 0
   },
   "surfshark": {
-   "ipv4": 2655,
+   "ipv4": 2649,
    "ipv6": 0
   },
   "ipvanish": {
