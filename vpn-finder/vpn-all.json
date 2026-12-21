@@ -1,8 +1,8 @@
 {
  "schema_version": "2.0",
  "generator": "vpn-finder",
- "generated_at": "2026-12-20T00:00:00-03:00",
- "run_date": "2026-12-20",
+ "generated_at": "2026-12-21T00:00:00-03:00",
+ "run_date": "2026-12-21",
  "window_days": 30,
  "sources": {
   "nordvpn": {
@@ -23,55 +23,55 @@
    "url": "https://serverlist.piaservers.net/vpninfo/servers/v6",
    "status": "ok",
    "error": null,
-   "addresses": 1584,
-   "hostnames": 377
+   "addresses": 1585,
+   "hostnames": 373
   },
   "surfshark": {
    "url": "https://api.surfshark.com/v3/server/clusters",
    "status": "ok",
    "error": null,
-   "addresses": 280,
-   "hostnames": 141
+   "addresses": 283,
+   "hostnames": 142
   },
   "ipvanish": {
    "url": "https://configs.ipvanish.com/configs/configs.zip",
    "status": "ok",
    "error": null,
-   "addresses": 3608,
-   "hostnames": 3608
+   "addresses": 3611,
+   "hostnames": 3611
   }
  },
  "dns": {
   "attempted": 3761,
-  "answered": 3749,
+  "answered": 3753,
   "empty": 0,
-  "failed": 12,
-  "with_ipv4": 3749,
+  "failed": 8,
+  "with_ipv4": 3753,
   "with_ipv6": 0,
-  "success_pct": 99.7
+  "success_pct": 99.8
  },
  "totals": {
-  "ips": 20298,
-  "ipv4": 19693,
+  "ips": 20173,
+  "ipv4": 19568,
   "ipv6": 605,
-  "pairs": 20542,
-  "hostnames": 12352,
-  "active": 13437,
-  "retained": 6861
+  "pairs": 20421,
+  "hostnames": 12272,
+  "active": 13444,
+  "retained": 6729
  },
  "changes": {
-  "added": 59,
-  "removed": 136
+  "added": 61,
+  "removed": 186
  },
  "cidr": {
-  "ipv4_blocks": 18927,
+  "ipv4_blocks": 18811,
   "ipv6_blocks": 605
  },
  "segments": {
   "ipv4_24": {
-   "total": 1797,
-   "exclusive": 1692,
-   "ambiguous": 105,
+   "total": 1779,
+   "exclusive": 1676,
+   "ambiguous": 103,
    "exclusive_pct": 94.2
   },
   "ipv6_64": {
@@ -83,7 +83,7 @@
  },
  "providers": {
   "nordvpn": {
-   "ipv4": 7254,
+   "ipv4": 7178,
    "ipv6": 0
   },
   "mullvad": {
@@ -91,11 +91,11 @@
    "ipv6": 605
   },
   "pia": {
-   "ipv4": 5557,
+   "ipv4": 5496,
    "ipv6": 0
   },
   "surfshark": {
-   "ipv4": 2649,
+   "ipv4": 2661,
    "ipv6": 0
   },
   "ipvanish": {
