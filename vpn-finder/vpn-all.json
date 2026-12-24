@@ -1,8 +1,8 @@
 {
  "schema_version": "2.0",
  "generator": "vpn-finder",
- "generated_at": "2026-12-23T00:00:00-03:00",
- "run_date": "2026-12-23",
+ "generated_at": "2026-12-24T00:00:00-03:00",
+ "run_date": "2026-12-24",
  "window_days": 30,
  "sources": {
   "nordvpn": {
@@ -23,8 +23,8 @@
    "url": "https://serverlist.piaservers.net/vpninfo/servers/v6",
    "status": "ok",
    "error": null,
-   "addresses": 1583,
-   "hostnames": 368
+   "addresses": 1578,
+   "hostnames": 371
   },
   "surfshark": {
    "url": "https://api.surfshark.com/v3/server/clusters",
@@ -37,40 +37,40 @@
    "url": "https://configs.ipvanish.com/configs/configs.zip",
    "status": "ok",
    "error": null,
-   "addresses": 3606,
-   "hostnames": 3606
+   "addresses": 3604,
+   "hostnames": 3604
   }
  },
  "dns": {
-  "attempted": 3761,
-  "answered": 3748,
+  "attempted": 3758,
+  "answered": 3746,
   "empty": 0,
-  "failed": 13,
-  "with_ipv4": 3748,
+  "failed": 12,
+  "with_ipv4": 3746,
   "with_ipv6": 0,
   "success_pct": 99.7
  },
  "totals": {
-  "ips": 20072,
-  "ipv4": 19467,
+  "ips": 19964,
+  "ipv4": 19359,
   "ipv6": 605,
-  "pairs": 20346,
-  "hostnames": 12274,
-  "active": 13431,
-  "retained": 6641
+  "pairs": 20241,
+  "hostnames": 12258,
+  "active": 13424,
+  "retained": 6540
  },
  "changes": {
-  "added": 69,
-  "removed": 118
+  "added": 44,
+  "removed": 152
  },
  "cidr": {
-  "ipv4_blocks": 18729,
+  "ipv4_blocks": 18638,
   "ipv6_blocks": 605
  },
  "segments": {
   "ipv4_24": {
-   "total": 1778,
-   "exclusive": 1675,
+   "total": 1769,
+   "exclusive": 1666,
    "ambiguous": 103,
    "exclusive_pct": 94.2
   },
@@ -91,11 +91,11 @@
    "ipv6": 605
   },
   "pia": {
-   "ipv4": 5377,
+   "ipv4": 5274,
    "ipv6": 0
   },
   "surfshark": {
-   "ipv4": 2673,
+   "ipv4": 2668,
    "ipv6": 0
   },
   "ipvanish": {
