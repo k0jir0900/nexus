@@ -1,8 +1,8 @@
 {
  "schema_version": "2.0",
  "generator": "vpn-finder",
- "generated_at": "2026-12-26T00:00:00-03:00",
- "run_date": "2026-12-26",
+ "generated_at": "2026-12-27T00:00:00-03:00",
+ "run_date": "2026-12-27",
  "window_days": 30,
  "sources": {
   "nordvpn": {
@@ -23,54 +23,54 @@
    "url": "https://serverlist.piaservers.net/vpninfo/servers/v6",
    "status": "ok",
    "error": null,
-   "addresses": 1620,
+   "addresses": 1605,
    "hostnames": 376
   },
   "surfshark": {
    "url": "https://api.surfshark.com/v3/server/clusters",
    "status": "ok",
    "error": null,
-   "addresses": 282,
-   "hostnames": 141
+   "addresses": 280,
+   "hostnames": 142
   },
   "ipvanish": {
    "url": "https://configs.ipvanish.com/configs/configs.zip",
    "status": "ok",
    "error": null,
-   "addresses": 3606,
-   "hostnames": 3606
+   "addresses": 3604,
+   "hostnames": 3604
   }
  },
  "dns": {
   "attempted": 3757,
-  "answered": 3747,
+  "answered": 3746,
   "empty": 0,
-  "failed": 10,
-  "with_ipv4": 3747,
+  "failed": 11,
+  "with_ipv4": 3746,
   "with_ipv6": 0,
   "success_pct": 99.7
  },
  "totals": {
-  "ips": 19800,
-  "ipv4": 19195,
+  "ips": 19708,
+  "ipv4": 19103,
   "ipv6": 605,
-  "pairs": 20078,
-  "hostnames": 12203,
-  "active": 13467,
-  "retained": 6333
+  "pairs": 19983,
+  "hostnames": 12123,
+  "active": 13448,
+  "retained": 6260
  },
  "changes": {
-  "added": 42,
-  "removed": 134
+  "added": 49,
+  "removed": 141
  },
  "cidr": {
-  "ipv4_blocks": 18490,
+  "ipv4_blocks": 18404,
   "ipv6_blocks": 605
  },
  "segments": {
   "ipv4_24": {
-   "total": 1761,
-   "exclusive": 1659,
+   "total": 1754,
+   "exclusive": 1652,
    "ambiguous": 102,
    "exclusive_pct": 94.2
   },
@@ -83,7 +83,7 @@
  },
  "providers": {
   "nordvpn": {
-   "ipv4": 7143,
+   "ipv4": 7065,
    "ipv6": 0
   },
   "mullvad": {
@@ -91,11 +91,11 @@
    "ipv6": 605
   },
   "pia": {
-   "ipv4": 5149,
+   "ipv4": 5134,
    "ipv6": 0
   },
   "surfshark": {
-   "ipv4": 2670,
+   "ipv4": 2671,
    "ipv6": 0
   },
   "ipvanish": {
