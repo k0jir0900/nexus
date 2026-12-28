@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "generator": "ntp-finder",
  "provider": "apple",
- "generated_at": "2026-12-27T00:22:13-03:00",
+ "generated_at": "2026-12-28T00:20:40-03:00",
  "summary": {
   "servers_total": 37,
   "servers_verified": 36,
@@ -11,7 +11,7 @@
   "discovered_last_run": 37,
   "hosts": 3,
   "regions": 42,
-  "dns_queries": 461
+  "dns_queries": 457
  },
  "hosts": [
   {
@@ -162,12 +162,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-12-04",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 1
+   "offset_ms": 0
   },
   "17.253.2.37": {
    "in_edl": true,
@@ -177,12 +177,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 1
+   "offset_ms": 3
   },
   "17.253.2.43": {
    "in_edl": true,
@@ -192,12 +192,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 3
+   "offset_ms": 2
   },
   "17.253.2.45": {
    "in_edl": true,
@@ -207,12 +207,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 3
+   "offset_ms": 2
   },
   "17.253.4.37": {
    "in_edl": true,
@@ -222,12 +222,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 0
+   "offset_ms": -2
   },
   "17.253.4.45": {
    "in_edl": true,
@@ -237,12 +237,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 0
+   "offset_ms": -1
   },
   "17.253.10.149": {
    "in_edl": true,
@@ -252,12 +252,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 0
+   "offset_ms": -1
   },
   "17.253.10.165": {
    "in_edl": true,
@@ -267,12 +267,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 1
+   "offset_ms": -2
   },
   "17.253.12.37": {
    "in_edl": true,
@@ -282,12 +282,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 0
+   "offset_ms": 1
   },
   "17.253.12.45": {
    "in_edl": true,
@@ -297,8 +297,8 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
@@ -312,12 +312,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 2
+   "offset_ms": -4
   },
   "17.253.14.45": {
    "in_edl": true,
@@ -327,12 +327,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -4
+   "offset_ms": 3
   },
   "17.253.16.125": {
    "in_edl": true,
@@ -342,12 +342,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 25
+   "offset_ms": 0
   },
   "17.253.16.253": {
    "in_edl": true,
@@ -357,8 +357,8 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
@@ -372,12 +372,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": 8
+   "offset_ms": 2
   },
   "17.253.18.131": {
    "in_edl": true,
@@ -387,12 +387,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": 11
+   "offset_ms": 6
   },
   "17.253.20.45": {
    "in_edl": true,
@@ -402,12 +402,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 2
+   "offset_ms": 3
   },
   "17.253.28.37": {
    "in_edl": true,
@@ -417,11 +417,11 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-15",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
-   "stratum": 2,
+   "stratum": 3,
    "offset_ms": -7
   },
   "17.253.28.45": {
@@ -432,12 +432,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-15",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -8
+   "offset_ms": -6
   },
   "17.253.34.131": {
    "in_edl": true,
@@ -447,12 +447,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": -19
+   "offset_ms": -21
   },
   "17.253.38.35": {
    "in_edl": true,
@@ -462,12 +462,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -9
+   "offset_ms": -7
   },
   "17.253.38.43": {
    "in_edl": true,
@@ -477,8 +477,8 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
@@ -492,12 +492,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": -6
+   "offset_ms": -7
   },
   "17.253.60.45": {
    "in_edl": true,
@@ -507,12 +507,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": -7
+   "offset_ms": -1
   },
   "17.253.66.37": {
    "in_edl": true,
@@ -522,12 +522,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -50
+   "offset_ms": -49
   },
   "17.253.66.45": {
    "in_edl": true,
@@ -537,12 +537,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -53
+   "offset_ms": -51
   },
   "17.253.68.123": {
    "in_edl": true,
@@ -552,12 +552,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -8
+   "offset_ms": -6
   },
   "17.253.68.125": {
    "in_edl": true,
@@ -567,12 +567,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 4
+   "offset_ms": 2
   },
   "17.253.68.251": {
    "in_edl": true,
@@ -582,12 +582,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 4
+   "offset_ms": -8
   },
   "17.253.68.253": {
    "in_edl": true,
@@ -597,12 +597,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": 6
+   "offset_ms": -7
   },
   "17.253.83.251": {
    "in_edl": true,
@@ -612,8 +612,8 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
@@ -627,8 +627,8 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
@@ -642,12 +642,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 1,
-   "offset_ms": -1
+   "offset_ms": -2
   },
   "17.253.110.125": {
    "in_edl": true,
@@ -657,12 +657,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": -5
+   "offset_ms": -11
   },
   "17.253.110.253": {
    "in_edl": true,
@@ -672,12 +672,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 2,
-   "offset_ms": -11
+   "offset_ms": -12
   },
   "17.253.114.35": {
    "in_edl": true,
@@ -687,12 +687,12 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
-   "probe_ok": false,
-   "probe_error": "timeout",
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
+   "probe_ok": true,
+   "probe_error": null,
    "stratum": 1,
-   "offset_ms": 13
+   "offset_ms": 5
   },
   "17.253.114.43": {
    "in_edl": true,
@@ -702,10 +702,10 @@
     "time.euro.apple.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-27",
-   "last_probe_at": "2026-12-27",
-   "probe_ok": true,
-   "probe_error": null,
+   "last_seen_dns": "2026-12-28",
+   "last_probe_at": "2026-12-28",
+   "probe_ok": false,
+   "probe_error": "timeout",
    "stratum": 1,
    "offset_ms": 3
   }
