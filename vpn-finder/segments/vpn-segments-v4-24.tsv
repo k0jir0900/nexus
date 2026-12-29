@@ -309,6 +309,7 @@
 82.140.187.0/24	surfshark
 82.152.117.0/24	pia
 82.197.75.0/24	nordvpn
+83.94.88.0/24	surfshark
 83.97.112.0/24	surfshark
 83.97.115.0/24	surfshark
 83.98.223.0/24	pia
@@ -689,7 +690,6 @@
 146.70.141.0/24	mullvad
 146.70.144.0/24	mullvad
 146.70.148.0/24	nordvpn
-146.70.160.0/24	surfshark
 146.70.163.0/24	surfshark
 146.70.165.0/24	mullvad
 146.70.166.0/24	mullvad
@@ -1121,7 +1121,6 @@
 185.195.233.0/24	mullvad
 185.196.0.0/24	surfshark
 185.198.190.0/24	surfshark
-185.198.191.0/24	surfshark
 185.201.188.0/24	mullvad
 185.204.1.0/24	mullvad
 185.206.225.0/24	nordvpn
