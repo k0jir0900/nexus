@@ -2,9 +2,9 @@
  "schema_version": "1.0",
  "generator": "ntp-finder",
  "provider": "microsoft",
- "generated_at": "2026-12-30T00:19:44-03:00",
+ "generated_at": "2026-12-31T00:16:59-03:00",
  "summary": {
-  "servers_total": 12,
+  "servers_total": 11,
   "servers_verified": 11,
   "servers_probed": 12,
   "window_days": 14,
@@ -43,12 +43,12 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
-   "offset_ms": 5
+   "offset_ms": 4
   },
   "20.101.57.9": {
    "in_edl": true,
@@ -56,12 +56,12 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
-   "offset_ms": 4
+   "offset_ms": 3
   },
   "20.189.79.72": {
    "in_edl": true,
@@ -69,8 +69,8 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
@@ -82,8 +82,8 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
@@ -95,8 +95,8 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
@@ -108,8 +108,8 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
@@ -121,8 +121,8 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
@@ -134,8 +134,8 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
@@ -147,21 +147,21 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
-   "offset_ms": 1
+   "offset_ms": 4
   },
   "52.231.114.183": {
-   "in_edl": true,
+   "in_edl": false,
    "hosts": [
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": false,
    "probe_error": "timeout",
    "stratum": 4,
@@ -173,12 +173,12 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
-   "offset_ms": 3
+   "offset_ms": 5
   },
   "168.61.215.74": {
    "in_edl": true,
@@ -186,12 +186,12 @@
     "time.windows.com"
    ],
    "first_seen": "2026-10-11",
-   "last_seen_dns": "2026-12-30",
-   "last_probe_at": "2026-12-30",
+   "last_seen_dns": "2026-12-31",
+   "last_probe_at": "2026-12-31",
    "probe_ok": true,
    "probe_error": null,
    "stratum": 4,
-   "offset_ms": 1
+   "offset_ms": 3
   }
  }
 }
